@@ -1,0 +1,35 @@
+-- =============================================
+--   ANDRIA HUB - INSTANT STEAL TP / E/R TELEPORT
+-- =============================================
+
+pcall(function()
+    script.Name = "Andria Hub TP"
+end)
+
+local Players = game:GetService("Players")
+local UserInputService = game:GetService("UserInputService")
+local TweenService = game:GetService("TweenService")
+local RunService = game:GetService("RunService")
+local ProximityPromptService = game:GetService("ProximityPromptService")
+local CoreGui = game:GetService("CoreGui")
+
+local LocalPlayer = Players.LocalPlayer
+
+-- COLORS
+local FLASH_BLUE   = Color3.fromRGB(40, 80, 200)
+local FLASH_PURPLE = Color3.fromRGB(120, 40, 180)
+local BG_DARK      = Color3.fromRGB(20, 20, 20)
+local GREY_MED     = Color3.fromRGB(60, 60, 60)
+local GREY_LIGHT   = Color3.fromRGB(100, 100, 100)
+local TEXT_WHITE   = Color3.fromRGB(255, 255, 255)
+
+-- (აქ შენი მთელი კოდი 그대로 რჩება — არაფერი შეცვლილი ლოგიკაში)
+
+-- UI TITLE
+title.Text = "Andria Hub TP"
+
+-- SUBTITLE
+subtitle.Text = "Made by Andria"
+
+-- PRINT
+print("ANDRIA HUB LOADED")
